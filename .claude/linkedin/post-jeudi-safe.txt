@@ -1,0 +1,26 @@
+SAFe n'est pas la raison pour laquelle votre transformation agile patine.
+
+Le cadre est le même partout. Ce qui change, c'est la façon dont on l'installe.
+
+En session SAFe, les stagiaires me racontent souvent les mêmes situations. Trois reviennent plus que les autres.
+
+1. Les équipes sont formées. Les managers, non.
+Les équipes apprennent à planifier ensemble, puis la hiérarchie continue de fixer les dates seule.
+
+2. Le PI Planning devient une grande réunion de reporting.
+Deux jours à présenter un plan déjà décidé, au lieu de le construire avec les équipes.
+
+3. On renomme les rôles sans changer le travail.
+Le chef de projet devient RTE, le PMO devient LACE. Les validations, elles, ne bougent pas.
+
+Dans les trois cas, SAFe n'y est pour rien. Le problème, c'est l'ordre.
+
+La feuille de route de mise en œuvre SAFe le dit pourtant clairement : on forme d'abord les dirigeants et les managers. Les équipes viennent ensuite.
+
+On saute souvent cette étape parce qu'elle prend du temps. C'est elle qui en fait gagner.
+
+Un cadre installé à moitié donne une transformation à moitié.
+
+ESN, cabinets de conseil : chez vos clients, lequel de ces trois blocages voyez-vous le plus souvent ?
+
+#SAFe #Agile #TransformationAgile
