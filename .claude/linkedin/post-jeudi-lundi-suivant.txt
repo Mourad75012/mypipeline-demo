@@ -1,25 +1,26 @@
 Tout le monde juge une formation certifiante à son taux de réussite à l'examen.
 
-Depuis 2019, plus de 4000 professionnels certifiés plus tard, je pense que c'est le mauvais chiffre.
+Depuis 2019, avec plus de 4000 professionnels certifiés, je pense que c'est le mauvais chiffre.
 
 L'examen, c'est le vendredi. Ce qui compte, c'est le lundi suivant.
 
-{{Prénom ou fonction}} avait décroché son {{certification}} du premier coup. Score excellent.
+Nathalie, après son SAFe Agilist, n'a pas parlé de son score. Son témoignage :
 
-{{Trois mois plus tard : ce qui s'est passé sur son projet, en 1 ou 2 phrases}}.
+« Je sors de cette formation en ayant compris SAFe, ses principes et comment l'appliquer. »
 
-Ce jour-là, j'ai compris que {{la leçon, en une phrase}}.
+Comment l'appliquer. C'est ça, le lundi.
 
-Depuis, dans chacune de mes sessions :
+Pour Mahe (PMP), c'est une pédagogie calée sur sa façon d'apprendre.
+Pour Hanane (ISTQB), ce sont les échanges en session qui ont débloqué les points difficiles.
 
-- les examens blancs préparent à l'examen
-- les mises en situation préparent au lundi
-- {{une pratique que vous ajoutez, ex. : chaque stagiaire repart avec un cas tiré de son propre projet}}
+Trois certifications. Le même constat.
 
-Pour un organisme de formation, la différence se voit six mois après. Dans les stagiaires qui reviennent. Et dans ceux qui vous recommandent.
+Dans mes sessions, les examens blancs préparent à l'examen. Les mises en situation et les études de cas tirées de vrais projets préparent au lundi. Et j'accompagne les stagiaires avant, pendant et après.
+
+Pour une entreprise ou un organisme de formation, le vrai retour se voit trois à six mois plus tard. Dans l'autonomie des équipes. Dans la qualité de leurs décisions.
 
 Un certificat ouvre une porte. Il ne dit rien de ce qu'on fait une fois entré.
 
-Responsables formation : qu'est-ce que vous mesurez, trois mois après une certification ?
+Responsables formation, L&D, dirigeants d'ESN : au-delà du taux de réussite, qu'est-ce que vous mesurez, trois mois après ?
 
-#FormationProfessionnelle #PMP #GestionDeProjet
+#FormationProfessionnelle #PMP #SAFe
