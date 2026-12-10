@@ -1392,6 +1392,18 @@
       "regex": "(?i)^\\s*(?:en résumé|pour résumer|en conclusion|pour conclure)\\b",
       "name": "Conclusion scolaire (\"En résumé\")",
       "fix": "Supprimez. Finissez sur l'idée la plus forte."
+    },
+    {
+      "id": "fr-pas-uniquement",
+      "regex": "(?i)\\bne (?:se )?(?:mesure|limite|résume|réduit|joue)\\w* pas (?:uniquement|seulement|simplement|qu'?)[^.!?\\n]{2,80}\\bmais (?:surtout|avant tout|aussi|également)\\b",
+      "name": "\"Ne se mesure pas uniquement à X, mais surtout à Y\"",
+      "fix": "Affirmez Y directement. Le contraste en deux temps est un tic repéré."
+    },
+    {
+      "id": "fr-bien-plus-que",
+      "regex": "(?i)\\bbien plus qu'?(?:une?|des)\\b",
+      "name": "\"Bien plus qu'un(e) X\"",
+      "fix": "Dites ce que c'est, pas ce que ce n'est pas seulement."
     }
   ]
 }
