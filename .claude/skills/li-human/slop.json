@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "note": "Lexicon used by humanize.py and detect.py. Replacements are plain-English and keep the sentence grammatical. Edit freely - it is meant to be yours.",
+  "note": "Lexicon used by humanize.py and detect.py. Replacements are plain-English and keep the sentence grammatical. Edit freely - it is meant to be yours. French entries (family *-fr) added for French-language posts.",
   "invisible": [
     {
       "cp": "U+200B",
@@ -550,6 +550,146 @@
       "find": "it is worth noting that",
       "replace": "note that",
       "family": "connectives"
+    },
+    {
+      "find": "véritable",
+      "replace": "",
+      "family": "adjectives-fr"
+    },
+    {
+      "find": "véritables",
+      "replace": "",
+      "family": "adjectives-fr"
+    },
+    {
+      "find": "cruciale",
+      "replace": "importante",
+      "family": "adjectives-fr"
+    },
+    {
+      "find": "cruciaux",
+      "replace": "importants",
+      "family": "adjectives-fr"
+    },
+    {
+      "find": "cruciales",
+      "replace": "importantes",
+      "family": "adjectives-fr"
+    },
+    {
+      "find": "primordial",
+      "replace": "important",
+      "family": "adjectives-fr"
+    },
+    {
+      "find": "primordiale",
+      "replace": "importante",
+      "family": "adjectives-fr"
+    },
+    {
+      "find": "primordiaux",
+      "replace": "importants",
+      "family": "adjectives-fr"
+    },
+    {
+      "find": "primordiales",
+      "replace": "importantes",
+      "family": "adjectives-fr"
+    },
+    {
+      "find": "incontournable",
+      "replace": "clé",
+      "family": "adjectives-fr"
+    },
+    {
+      "find": "incontournables",
+      "replace": "clés",
+      "family": "adjectives-fr"
+    },
+    {
+      "find": "holistique",
+      "replace": "d'ensemble",
+      "family": "adjectives-fr"
+    },
+    {
+      "find": "disruptif",
+      "replace": "radical",
+      "family": "adjectives-fr"
+    },
+    {
+      "find": "disruptive",
+      "replace": "radicale",
+      "family": "adjectives-fr"
+    },
+    {
+      "find": "disruptifs",
+      "replace": "radicaux",
+      "family": "adjectives-fr"
+    },
+    {
+      "find": "disruptives",
+      "replace": "radicales",
+      "family": "adjectives-fr"
+    },
+    {
+      "find": "révolutionnaire",
+      "replace": "de rupture",
+      "family": "adjectives-fr"
+    },
+    {
+      "find": "synergie",
+      "replace": "collaboration",
+      "family": "nouns-fr"
+    },
+    {
+      "find": "synergies",
+      "replace": "collaborations",
+      "family": "nouns-fr"
+    },
+    {
+      "find": "écosystème",
+      "replace": "environnement",
+      "family": "nouns-fr"
+    },
+    {
+      "find": "écosystèmes",
+      "replace": "environnements",
+      "family": "nouns-fr"
+    },
+    {
+      "find": "paradigme",
+      "replace": "modèle",
+      "family": "nouns-fr"
+    },
+    {
+      "find": "paradigmes",
+      "replace": "modèles",
+      "family": "nouns-fr"
+    },
+    {
+      "find": "levier",
+      "replace": "moteur",
+      "family": "nouns-fr"
+    },
+    {
+      "find": "leviers",
+      "replace": "moteurs",
+      "family": "nouns-fr"
+    },
+    {
+      "find": "booster",
+      "replace": "accélérer",
+      "family": "verbs-fr"
+    },
+    {
+      "find": "propulser",
+      "replace": "faire décoller",
+      "family": "verbs-fr"
+    },
+    {
+      "find": "révolutionner",
+      "replace": "transformer",
+      "family": "verbs-fr"
     }
   ],
   "phrases": [
@@ -712,6 +852,436 @@
       "find": "who's with me",
       "replace": "",
       "family": "closers"
+    },
+    {
+      "find": "dans le monde d'aujourd'hui",
+      "replace": "aujourd'hui",
+      "family": "openers-fr"
+    },
+    {
+      "find": "dans un monde en constante évolution",
+      "replace": "aujourd'hui",
+      "family": "openers-fr"
+    },
+    {
+      "find": "dans un monde en perpétuelle évolution",
+      "replace": "aujourd'hui",
+      "family": "openers-fr"
+    },
+    {
+      "find": "dans un monde en pleine mutation",
+      "replace": "aujourd'hui",
+      "family": "openers-fr"
+    },
+    {
+      "find": "dans un monde qui change",
+      "replace": "aujourd'hui",
+      "family": "openers-fr"
+    },
+    {
+      "find": "à l'ère du numérique",
+      "replace": "aujourd'hui",
+      "family": "openers-fr"
+    },
+    {
+      "find": "à l'ère du digital",
+      "replace": "aujourd'hui",
+      "family": "openers-fr"
+    },
+    {
+      "find": "dans le paysage actuel",
+      "replace": "aujourd'hui",
+      "family": "openers-fr"
+    },
+    {
+      "find": "de nos jours",
+      "replace": "aujourd'hui",
+      "family": "openers-fr"
+    },
+    {
+      "find": "à l'heure où",
+      "replace": "alors que",
+      "family": "openers-fr"
+    },
+    {
+      "find": "dans un contexte où",
+      "replace": "alors que",
+      "family": "openers-fr"
+    },
+    {
+      "find": "il est important de noter que",
+      "replace": "",
+      "family": "openers-fr"
+    },
+    {
+      "find": "il est important de souligner que",
+      "replace": "",
+      "family": "openers-fr"
+    },
+    {
+      "find": "il est essentiel de souligner que",
+      "replace": "",
+      "family": "openers-fr"
+    },
+    {
+      "find": "il convient de noter que",
+      "replace": "",
+      "family": "openers-fr"
+    },
+    {
+      "find": "il convient de souligner que",
+      "replace": "",
+      "family": "openers-fr"
+    },
+    {
+      "find": "force est de constater que",
+      "replace": "",
+      "family": "openers-fr"
+    },
+    {
+      "find": "il est indéniable que",
+      "replace": "",
+      "family": "openers-fr"
+    },
+    {
+      "find": "il ne fait aucun doute que",
+      "replace": "",
+      "family": "openers-fr"
+    },
+    {
+      "find": "ce n'est un secret pour personne",
+      "replace": "on le sait",
+      "family": "openers-fr"
+    },
+    {
+      "find": "soyons honnêtes",
+      "replace": "",
+      "family": "openers-fr"
+    },
+    {
+      "find": "je suis ravi de vous annoncer que",
+      "replace": "",
+      "family": "openers-fr"
+    },
+    {
+      "find": "je suis ravie de vous annoncer que",
+      "replace": "",
+      "family": "openers-fr"
+    },
+    {
+      "find": "je suis fier de vous annoncer que",
+      "replace": "",
+      "family": "openers-fr"
+    },
+    {
+      "find": "je suis fière de vous annoncer que",
+      "replace": "",
+      "family": "openers-fr"
+    },
+    {
+      "find": "j'ai le plaisir de vous annoncer que",
+      "replace": "",
+      "family": "openers-fr"
+    },
+    {
+      "find": "sans plus attendre",
+      "replace": "",
+      "family": "openers-fr"
+    },
+    {
+      "find": "accrochez-vous",
+      "replace": "",
+      "family": "openers-fr"
+    },
+    {
+      "find": "plongeons au cœur de",
+      "replace": "voyons",
+      "family": "verbs-fr"
+    },
+    {
+      "find": "plongeons dans",
+      "replace": "voyons",
+      "family": "verbs-fr"
+    },
+    {
+      "find": "plonger au cœur de",
+      "replace": "examiner",
+      "family": "verbs-fr"
+    },
+    {
+      "find": "plonger dans l'univers de",
+      "replace": "découvrir",
+      "family": "verbs-fr"
+    },
+    {
+      "find": "mettre en lumière",
+      "replace": "montrer",
+      "family": "verbs-fr"
+    },
+    {
+      "find": "met en lumière",
+      "replace": "montre",
+      "family": "verbs-fr"
+    },
+    {
+      "find": "mettent en lumière",
+      "replace": "montrent",
+      "family": "verbs-fr"
+    },
+    {
+      "find": "mettre l'accent sur",
+      "replace": "insister sur",
+      "family": "verbs-fr"
+    },
+    {
+      "find": "met l'accent sur",
+      "replace": "insiste sur",
+      "family": "verbs-fr"
+    },
+    {
+      "find": "tirer parti de",
+      "replace": "utiliser",
+      "family": "verbs-fr"
+    },
+    {
+      "find": "tirez parti de",
+      "replace": "utilisez",
+      "family": "verbs-fr"
+    },
+    {
+      "find": "tirer pleinement parti de",
+      "replace": "utiliser",
+      "family": "verbs-fr"
+    },
+    {
+      "find": "joue un rôle clé",
+      "replace": "compte",
+      "family": "verbs-fr"
+    },
+    {
+      "find": "joue un rôle crucial",
+      "replace": "compte",
+      "family": "verbs-fr"
+    },
+    {
+      "find": "joue un rôle essentiel",
+      "replace": "compte",
+      "family": "verbs-fr"
+    },
+    {
+      "find": "joue un rôle central",
+      "replace": "compte",
+      "family": "verbs-fr"
+    },
+    {
+      "find": "jouent un rôle clé",
+      "replace": "comptent",
+      "family": "verbs-fr"
+    },
+    {
+      "find": "jouent un rôle crucial",
+      "replace": "comptent",
+      "family": "verbs-fr"
+    },
+    {
+      "find": "jouent un rôle essentiel",
+      "replace": "comptent",
+      "family": "verbs-fr"
+    },
+    {
+      "find": "changer la donne",
+      "replace": "tout changer",
+      "family": "verbs-fr"
+    },
+    {
+      "find": "change la donne",
+      "replace": "change tout",
+      "family": "verbs-fr"
+    },
+    {
+      "find": "naviguer dans",
+      "replace": "s'y retrouver dans",
+      "family": "verbs-fr"
+    },
+    {
+      "find": "relever les défis",
+      "replace": "régler les problèmes",
+      "family": "verbs-fr"
+    },
+    {
+      "find": "en constante évolution",
+      "replace": "qui change vite",
+      "family": "adjectives-fr"
+    },
+    {
+      "find": "en perpétuelle évolution",
+      "replace": "qui change vite",
+      "family": "adjectives-fr"
+    },
+    {
+      "find": "approche holistique",
+      "replace": "approche globale",
+      "family": "adjectives-fr"
+    },
+    {
+      "find": "vision holistique",
+      "replace": "vision d'ensemble",
+      "family": "adjectives-fr"
+    },
+    {
+      "find": "un véritable game changer",
+      "replace": "un vrai tournant",
+      "family": "nouns-fr"
+    },
+    {
+      "find": "un game changer",
+      "replace": "un tournant",
+      "family": "nouns-fr"
+    },
+    {
+      "find": "changement de paradigme",
+      "replace": "changement de fond",
+      "family": "nouns-fr"
+    },
+    {
+      "find": "la pierre angulaire",
+      "replace": "la base",
+      "family": "nouns-fr"
+    },
+    {
+      "find": "le fer de lance",
+      "replace": "le moteur",
+      "family": "nouns-fr"
+    },
+    {
+      "find": "la clé du succès",
+      "replace": "ce qui marche",
+      "family": "nouns-fr"
+    },
+    {
+      "find": "les clés du succès",
+      "replace": "ce qui marche",
+      "family": "nouns-fr"
+    },
+    {
+      "find": "un atout majeur",
+      "replace": "un atout",
+      "family": "nouns-fr"
+    },
+    {
+      "find": "un enjeu majeur",
+      "replace": "un enjeu",
+      "family": "nouns-fr"
+    },
+    {
+      "find": "des enjeux majeurs",
+      "replace": "des enjeux",
+      "family": "nouns-fr"
+    },
+    {
+      "find": "en effet",
+      "replace": "",
+      "family": "connectives-fr"
+    },
+    {
+      "find": "de plus",
+      "replace": "",
+      "family": "connectives-fr"
+    },
+    {
+      "find": "en outre",
+      "replace": "",
+      "family": "connectives-fr"
+    },
+    {
+      "find": "par ailleurs",
+      "replace": "",
+      "family": "connectives-fr"
+    },
+    {
+      "find": "qui plus est",
+      "replace": "",
+      "family": "connectives-fr"
+    },
+    {
+      "find": "sans aucun doute",
+      "replace": "",
+      "family": "connectives-fr"
+    },
+    {
+      "find": "en fin de compte",
+      "replace": "",
+      "family": "connectives-fr"
+    },
+    {
+      "find": "en définitive",
+      "replace": "",
+      "family": "connectives-fr"
+    },
+    {
+      "find": "il va sans dire que",
+      "replace": "",
+      "family": "connectives-fr"
+    },
+    {
+      "find": "en conclusion",
+      "replace": "",
+      "family": "closers-fr"
+    },
+    {
+      "find": "pour conclure",
+      "replace": "",
+      "family": "closers-fr"
+    },
+    {
+      "find": "en résumé",
+      "replace": "",
+      "family": "closers-fr"
+    },
+    {
+      "find": "relisez cette phrase",
+      "replace": "",
+      "family": "closers-fr"
+    },
+    {
+      "find": "laissez-moi un commentaire",
+      "replace": "",
+      "family": "closers-fr"
+    },
+    {
+      "find": "dites-le-moi en commentaire",
+      "replace": "",
+      "family": "closers-fr"
+    },
+    {
+      "find": "dites-moi en commentaire",
+      "replace": "",
+      "family": "closers-fr"
+    },
+    {
+      "find": "partagez vos réflexions en commentaire",
+      "replace": "",
+      "family": "closers-fr"
+    },
+    {
+      "find": "enregistrez ce post",
+      "replace": "",
+      "family": "closers-fr"
+    },
+    {
+      "find": "sauvegardez ce post",
+      "replace": "",
+      "family": "closers-fr"
+    },
+    {
+      "find": "l'avenir appartient à ceux qui",
+      "replace": "",
+      "family": "closers-fr"
+    },
+    {
+      "find": "le choix vous appartient",
+      "replace": "",
+      "family": "closers-fr"
     }
   ],
   "structures": [
@@ -780,6 +1350,48 @@
       "regex": "(?i)\\b(?:agree\\?|thoughts\\?|who else\\b|am i wrong\\?)\\s*$",
       "name": "Reflex engagement bait",
       "fix": "Ask a question only you could ask, about the specific thing above it."
+    },
+    {
+      "id": "fr-pas-juste",
+      "regex": "(?i)\\bce n'?est pas (?:juste|seulement|simplement|qu'?)[^.!?\\n]{2,60}[,.] c'?est\\b",
+      "name": "\"Ce n'est pas juste X, c'est Y\"",
+      "fix": "Dites directement ce que vous voulez dire. Supprimez la première moitié."
+    },
+    {
+      "id": "fr-il-ne-sagit-pas",
+      "regex": "(?i)\\bil ne s'?agit pas (?:juste |seulement |simplement )?de [^.!?\\n]{2,60}\\bmais (?:bien )?de\\b",
+      "name": "\"Il ne s'agit pas de X, mais de Y\"",
+      "fix": "Gardez Y. Le contraste artificiel sonne IA."
+    },
+    {
+      "id": "fr-non-seulement",
+      "regex": "(?i)\\bnon seulement\\b[^.!?\\n]{2,80}\\bmais (?:aussi|également)\\b",
+      "name": "\"Non seulement X, mais aussi Y\"",
+      "fix": "Deux phrases, ou gardez seulement la plus forte."
+    },
+    {
+      "id": "fr-triade",
+      "regex": "(?i)\\b\\w+, \\w+ et \\w+\\.",
+      "name": "Triade \"X, Y et Z.\"",
+      "fix": "Gardez les deux meilleurs, ou ajoutez un quatrième élément concret."
+    },
+    {
+      "id": "fr-resultat",
+      "regex": "(?i)^\\s*(?:le résultat|le meilleur|la vraie question|le piège)\\s*\\?\\s*$",
+      "name": "Ligne-question rhétorique (\"Le résultat ?\")",
+      "fix": "Donnez le résultat directement."
+    },
+    {
+      "id": "fr-appat",
+      "regex": "(?i)(?:\\bet vous\\s*\\?|\\bqu'?en pensez-vous\\s*\\?|\\bd'?accord\\s*\\?|\\bqui d'?autre\\b)\\s*$",
+      "name": "Appât à engagement (\"Et vous ?\", \"Qu'en pensez-vous ?\")",
+      "fix": "Posez une vraie question précise, ou rien."
+    },
+    {
+      "id": "fr-en-resume",
+      "regex": "(?i)^\\s*(?:en résumé|pour résumer|en conclusion|pour conclure)\\b",
+      "name": "Conclusion scolaire (\"En résumé\")",
+      "fix": "Supprimez. Finissez sur l'idée la plus forte."
     }
   ]
 }

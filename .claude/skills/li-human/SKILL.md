@@ -25,6 +25,13 @@ plain-English replacements, 17 invisible character classes, 11 typographic
 substitutions, and 11 structural tells. It is meant to be edited. If the user
 has a word they always use that the lexicon strips, remove it from the file.
 
+**French.** The lexicon also carries French entries (families ending in `-fr`):
+"dans un monde en constante évolution", "véritable levier", "joue un rôle clé",
+"en effet", "plongeons dans", "Et vous, qu'en pensez-vous ?" and so on, plus French
+structural tells ("Ce n'est pas juste X, c'est Y", "Non seulement... mais aussi").
+The space French puts before `; : ! ?` is kept. French has no contractions in the
+English sense, so the VOICE check runs lower on French text: read it as a relative score.
+
 ## What gets fixed automatically
 
 **1. Invisible characters.** Zero-width spaces and joiners, word joiners,

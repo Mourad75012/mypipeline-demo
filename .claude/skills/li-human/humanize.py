@@ -38,6 +38,7 @@ LEX = os.path.join(HERE, "slop.json")
 
 URL_RE = re.compile(r"https?://\S+|www\.\S+|\S+@\S+\.\S+")
 SENT_RE = re.compile(r"[^.!?\n]+[.!?]*")
+DEL = "\x01"  # marks a deleted lexicon hit until clean-up
 
 
 def load_lexicon(path=LEX):
@@ -140,11 +141,22 @@ def pass_lexical(text, lex):
             continue
         hits.append({"find": find, "replace": entry["replace"] or "(deleted)",
                      "count": len(found), "family": entry["family"]})
-        text = pattern.sub(lambda m: _match_case(m.group(0), entry["replace"]), text)
-    # Clean up after deletions.
+        # A deletion leaves a DEL marker so the sentence start can be repaired.
+        text = pattern.sub(lambda m: _match_case(m.group(0), entry["replace"])
+                           or DEL, text)
+    # Clean up after deletions: eat the comma a deleted connective leaves
+    # ("En effet, la" / "Moreover, the"), then capitalise a sentence that now
+    # starts lower-case.
+    text = re.sub(DEL + r"[ \t]*[,;:]?[ \t]*", DEL, text)
+    text = re.sub(r"(?m)(^[ \t]*|[.!?][ \t]+)" + DEL + r"+([\"'(]*)(\w)",
+                  lambda m: m.group(1) + m.group(2) + m.group(3).upper(), text)
+    text = text.replace(DEL, " ")
     text = re.sub(r"[ \t]{2,}", " ", text)
     text = re.sub(r"(?m)^[ \t]*([,.;:])\s*", "", text)
-    text = re.sub(r"\s+([,.;:!?])", r"\1", text)
+    # Only , and . are pulled back: French puts a space before ; : ! ?
+    text = re.sub(r"[ \t]+([,.])", r"\1", text)
+    text = re.sub(r"([.!?]),", r"\1", text)
+    text = re.sub(r",[ \t]*([.!?])", r"\1", text)
     text = re.sub(r"(?m)^[ \t]+$", "", text)
     text = re.sub(r"\n{3,}", "\n\n", text)
     # An em dash that became a comma, followed by a sentence connective, leaves
