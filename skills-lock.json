@@ -1,0 +1,110 @@
+{
+  "skills": {
+    "broll": {
+      "commit": "537c354e2429210a93b0dba8128624556362465a",
+      "computedHash": "74f5f918c03d9eb7e42748390b7b3e302f2ae5bbdac67d753861a0d595fcf363",
+      "skillPath": "skills/broll/SKILL.md",
+      "source": "Melvynx/video-agent-skills",
+      "sourceType": "github"
+    },
+    "clips": {
+      "commit": "537c354e2429210a93b0dba8128624556362465a",
+      "computedHash": "c273c3fe5673b9ece70490449d87160c63bf76c72274fa173a9b7c3a06bcd9d3",
+      "skillPath": "skills/clips/SKILL.md",
+      "source": "Melvynx/video-agent-skills",
+      "sourceType": "github"
+    },
+    "codex-images": {
+      "commit": "537c354e2429210a93b0dba8128624556362465a",
+      "computedHash": "e8abdaa8f63415e6d98e874f8085d3067b21526533169c995a0b25f083cc3deb",
+      "skillPath": "skills/codex-images/SKILL.md",
+      "source": "Melvynx/video-agent-skills",
+      "sourceType": "github"
+    },
+    "editing": {
+      "commit": "537c354e2429210a93b0dba8128624556362465a",
+      "computedHash": "22991683aec65ea1cded3adf4060cbd129fb4a916636d10f3a1373dc93e8facc",
+      "skillPath": "skills/editing/SKILL.md",
+      "source": "Melvynx/video-agent-skills",
+      "sourceType": "github"
+    },
+    "insta-audit": {
+      "commit": "537c354e2429210a93b0dba8128624556362465a",
+      "computedHash": "980de2fd8b12fb640f09f53f728a6e69000fdda46f15f040530f61d70b62fe99",
+      "skillPath": "skills/insta-audit/SKILL.md",
+      "source": "Melvynx/video-agent-skills",
+      "sourceType": "github"
+    },
+    "outliers": {
+      "commit": "537c354e2429210a93b0dba8128624556362465a",
+      "computedHash": "f102aa814dbf19315d481e8fe3e82681e076c62d99c99e6cd45aecfc82aa79a2",
+      "skillPath": "skills/outliers/SKILL.md",
+      "source": "Melvynx/video-agent-skills",
+      "sourceType": "github"
+    },
+    "pourquoi-acheter-editing-ia-pro": {
+      "commit": "537c354e2429210a93b0dba8128624556362465a",
+      "computedHash": "359e3bacdf461abcbb7a7e8a240ed84b75e9c0235163f3f9ab1b598b1757fd0c",
+      "skillPath": "skills/pourquoi-acheter-editing-ia-pro/SKILL.md",
+      "source": "Melvynx/video-agent-skills",
+      "sourceType": "github"
+    },
+    "publish": {
+      "commit": "537c354e2429210a93b0dba8128624556362465a",
+      "computedHash": "c6fa7a240f8e0a442b6efb2cf0d7e80eff1dc0bffcc770ba4837e6eb3cf71896",
+      "skillPath": "skills/publish/SKILL.md",
+      "source": "Melvynx/video-agent-skills",
+      "sourceType": "github"
+    },
+    "short-editing": {
+      "commit": "537c354e2429210a93b0dba8128624556362465a",
+      "computedHash": "404ad5d0a1e765c559370d66cdd3e342e5d57b07db1bef213ba63e1c72497c0e",
+      "skillPath": "skills/short-editing/SKILL.md",
+      "source": "Melvynx/video-agent-skills",
+      "sourceType": "github"
+    },
+    "short-translate": {
+      "commit": "537c354e2429210a93b0dba8128624556362465a",
+      "computedHash": "6541b7f40e7a338b258b19c13330695ff234931cd793788b6bbffe60203f71ed",
+      "skillPath": "skills/short-translate/SKILL.md",
+      "source": "Melvynx/video-agent-skills",
+      "sourceType": "github"
+    },
+    "steal": {
+      "commit": "537c354e2429210a93b0dba8128624556362465a",
+      "computedHash": "fa037217f27a9aa653990d613e1dfa9162181b87a8543c448be9ea3415833dc2",
+      "skillPath": "skills/steal/SKILL.md",
+      "source": "Melvynx/video-agent-skills",
+      "sourceType": "github"
+    },
+    "studio-script": {
+      "commit": "537c354e2429210a93b0dba8128624556362465a",
+      "computedHash": "a85f95ee8556a7c05dc3a4d42fa10e64ef759dc31219e31069b043a95f91bad1",
+      "skillPath": "skills/studio-script/SKILL.md",
+      "source": "Melvynx/video-agent-skills",
+      "sourceType": "github"
+    },
+    "studio-setup": {
+      "commit": "537c354e2429210a93b0dba8128624556362465a",
+      "computedHash": "ec26a5fa2e6ca1064682a44e40ada78a99f09658749772b526c2fc11ea1add4c",
+      "skillPath": "skills/studio-setup/SKILL.md",
+      "source": "Melvynx/video-agent-skills",
+      "sourceType": "github"
+    },
+    "vox": {
+      "commit": "537c354e2429210a93b0dba8128624556362465a",
+      "computedHash": "84485ad3b56dc64e321c877d734520d4072a101e36667cd7d215929e6e837997",
+      "skillPath": "skills/vox/SKILL.md",
+      "source": "Melvynx/video-agent-skills",
+      "sourceType": "github"
+    },
+    "youtube-editing": {
+      "commit": "537c354e2429210a93b0dba8128624556362465a",
+      "computedHash": "57825984d16d32433aa88a5b76498c566929a2d1d11fca3d4c685bf6e3d48650",
+      "skillPath": "skills/youtube-editing/SKILL.md",
+      "source": "Melvynx/video-agent-skills",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
