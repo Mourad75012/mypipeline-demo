@@ -45,10 +45,50 @@
         "policyHash": "sha256:00b63b2f746eb8b9095bbd5e1dbae4ddd74fd92a6740b72f59f4069fbfda4737"
       },
       "hash": "sha256:2fcb22e03ebd726a6ff3be1751ef06d36739aabcc9d294aae29751e5b5598dfc"
+    },
+    {
+      "payload": {
+        "receiptId": "sha256:ff43178ee08c60406b4ff7bb2ae6dd95793ade8c7b6fbaeca675674b17b95e44",
+        "previousReceiptHash": "sha256:2fcb22e03ebd726a6ff3be1751ef06d36739aabcc9d294aae29751e5b5598dfc",
+        "sequence": 1,
+        "issuedAt": 1797887783875,
+        "request": {
+          "identity": {
+            "id": "legacy-cli",
+            "type": "legacy"
+          },
+          "action": {
+            "type": "mcp.tool.call",
+            "resource": "hooks_intelligence_verified-ingest",
+            "tool": "hooks_intelligence_verified-ingest",
+            "server": "ruflo",
+            "network": false,
+            "destructive": false
+          },
+          "context": {
+            "metadata": {
+              "inputDigest": "sha256:b72ed13cb525af2592de7b88e763277fa14592edc468666510c59a8cf02dd505"
+            },
+            "now": 1797887783875
+          },
+          "requestId": "eb39ed4d-5fbd-4f3e-8524-e011eea1f028"
+        },
+        "decision": {
+          "requestId": "eb39ed4d-5fbd-4f3e-8524-e011eea1f028",
+          "outcome": "allowed",
+          "enforcedOutcome": "allowed",
+          "mode": "legacy",
+          "reason": "legacy-default-allow",
+          "matchedRules": [],
+          "obligations": []
+        },
+        "policyHash": "sha256:00b63b2f746eb8b9095bbd5e1dbae4ddd74fd92a6740b72f59f4069fbfda4737"
+      },
+      "hash": "sha256:27ac2956451f30bde2ac0de3ca304a732033dee10ccddebcb1f359136fd8ed48"
     }
   ],
   "migratedAt": 1796016982938,
   "migratedFrom": "pre-ADR-324; capabilities=.swarm/memory.db",
-  "ledgerHead": "sha256:2fcb22e03ebd726a6ff3be1751ef06d36739aabcc9d294aae29751e5b5598dfc",
-  "ledgerLength": 1
+  "ledgerLength": 2,
+  "ledgerHead": "sha256:27ac2956451f30bde2ac0de3ca304a732033dee10ccddebcb1f359136fd8ed48"
 }
