@@ -184,7 +184,9 @@
     "ruflo-mods@ruflo": true,
     "ruflo-swarm@ruflo": true,
     "ruflo-console@ruflo": true,
-    "marketing-skills@marketingskills": true
+    "marketing-skills@marketingskills": true,
+    "ponytail@ponytail": true,
+    "agent-skills@addy-agent-skills": true
   },
   "extraKnownMarketplaces": {
     "ruflo": {
@@ -197,6 +199,18 @@
       "source": {
         "source": "github",
         "repo": "coreyhaines31/marketingskills"
+      }
+    },
+    "ponytail": {
+      "source": {
+        "source": "github",
+        "repo": "DietrichGebert/ponytail"
+      }
+    },
+    "addy-agent-skills": {
+      "source": {
+        "source": "github",
+        "repo": "addyosmani/agent-skills"
       }
     }
   },
