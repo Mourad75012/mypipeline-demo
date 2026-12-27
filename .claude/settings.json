@@ -187,7 +187,8 @@
     "marketing-skills@marketingskills": true,
     "ponytail@ponytail": true,
     "agent-skills@addy-agent-skills": true,
-    "claude-content-skills@ootto-content-skills": true
+    "claude-content-skills@ootto-content-skills": true,
+    "ecc@ecc": true
   },
   "extraKnownMarketplaces": {
     "ruflo": {
@@ -218,6 +219,12 @@
       "source": {
         "source": "github",
         "repo": "Ootto-AI/claude-content-skills"
+      }
+    },
+    "ecc": {
+      "source": {
+        "source": "github",
+        "repo": "affaan-m/ECC"
       }
     }
   },
