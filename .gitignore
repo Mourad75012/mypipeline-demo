@@ -1,11 +1,6 @@
 .ecc-run/
 
-# Ruflo local secrets and runtime data
+# Local secrets
 .env
 .env.local
 .env.*.local
-.claude-flow/data/
-.claude-flow/logs/
-.claude-flow/sessions/
-.claude-flow/policy/state.json
-.claude-flow/policy/ledger-anchors.json
